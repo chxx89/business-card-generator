@@ -1,0 +1,16 @@
+{
+  "name": "business-card-generator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "@playwright/test": "latest",
+    "express": "latest",
+    "pinyin": "^4.0.0",
+    "sharp": "^0.34.5"
+  }
+}

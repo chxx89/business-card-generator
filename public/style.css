@@ -1,0 +1,153 @@
+@font-face {
+  font-family: "Source Han Sans SC";
+  src: url("/fonts/SourceHanSansSC-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans Condensed";
+  src: url("/fonts/IBMPlexSansCondensed-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans Condensed";
+  src: url("/fonts/IBMPlexSansCondensed-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans Condensed";
+  src: url("/fonts/IBMPlexSansCondensed-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "IBM Plex Sans Condensed";
+  src: url("/fonts/IBMPlexSansCondensed-LightItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: block;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+
+.card {
+  position: relative;
+  width: 398px;
+  height: 651px;
+  overflow: hidden;
+  color: #ffffff;
+}
+
+.card-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+  pointer-events: none;
+}
+
+.identity-block {
+  position: absolute;
+  left: 70px;
+  top: 92px;
+  display: flex;
+  align-items: flex-start;
+  column-gap: 16px;
+}
+
+.cn-name {
+  font-family: "Source Han Sans SC", sans-serif;
+  font-size: 40px;
+  line-height: 58px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.meta-block {
+  display: flex;
+  flex-direction: column;
+  padding-top: 9px;
+}
+
+.en-name {
+  height: 24px;
+  font-family: "IBM Plex Sans Condensed", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.title {
+  margin-top: -1px;
+  font-family: "IBM Plex Sans Condensed", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 300;
+  letter-spacing: 0.01em;
+  font-style: italic;
+  white-space: nowrap;
+  color: #ff9af7;
+}
+
+.contact-block {
+  position: absolute;
+  left: 70px;
+  top: 186px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 4px;
+}
+
+.phone {
+  font-family: "IBM Plex Sans Condensed", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.email-row {
+  display: flex;
+  column-gap: 2px;
+  font-family: "IBM Plex Sans Condensed", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  white-space: nowrap;
+}
+
+.email-prefix {
+  font-weight: 500;
+  letter-spacing: 0.005em;
+}
+
+.email-suffix {
+  font-weight: 300;
+  font-style: italic;
+  letter-spacing: 0.01em;
+  color: #ff9af7;
+}
+
+.en-name.is-empty {
+  visibility: hidden;
+}
